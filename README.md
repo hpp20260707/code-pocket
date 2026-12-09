@@ -10,7 +10,7 @@ Official downloads, documentation, privacy policy, and support resources for **C
 Open Bridge on your Mac, then scan its pairing QR code with Code Pocket on iPhone.
 在 Mac 上打开 Bridge，再用 iPhone 上的 Code Pocket 扫码配对。
 
-- Latest Mac release: Code Pocket Bridge 1.0.2 (macOS 14+)
+- Latest Mac release: Code Pocket Bridge 1.0.3 (macOS 14+)
 - Product site: https://hpp20260707.github.io/code-pocket/
 - Mac Bridge releases: https://github.com/hpp20260707/code-pocket/releases
 - Support: https://hpp20260707.github.io/code-pocket/support.html
