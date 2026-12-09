@@ -364,7 +364,7 @@ code {
   .nav-links a { white-space: nowrap; }
   .language-switch { align-self: flex-start; margin-left: 0; }
   .hero { padding-top: 46px; }
-  .hero-art { min-height: 220px; }
+  .hero-art { grid-row: auto; min-height: 220px; }
   .hero-art img { width: 180px; }
   .site-footer { flex-direction: column; }
 }

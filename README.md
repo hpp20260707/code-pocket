@@ -2,9 +2,17 @@
 
 Official downloads, documentation, privacy policy, and support resources for **Code Pocket** and **Code Pocket Bridge**.
 
+## Download / 下载
+
+- **iPhone** · [Download Code Pocket on the App Store / 下载 iPhone App](https://apps.apple.com/app/id6806752106)
+- **Mac** · [Download and install Code Pocket Bridge / 下载并安装 Bridge](https://hpp20260707.github.io/code-pocket/download.html)
+
+Open Bridge on your Mac, then scan its pairing QR code with Code Pocket on iPhone.
+在 Mac 上打开 Bridge，再用 iPhone 上的 Code Pocket 扫码配对。
+
+- Latest Mac release: Code Pocket Bridge 1.0.2 (macOS 14+)
 - Product site: https://hpp20260707.github.io/code-pocket/
-- Downloads: https://github.com/hpp20260707/code-pocket/releases
-- Current release: Pocket 1.0.2 (54) is available on the App Store; Code Pocket Bridge 1.0.2 (54) requires macOS 14+. Update both products together to Wire 67. Pocket 1.0.1 and earlier 1.0.2 test builds are incompatible.
+- Mac Bridge releases: https://github.com/hpp20260707/code-pocket/releases
 - Support: https://hpp20260707.github.io/code-pocket/support.html
 - Privacy policy: https://hpp20260707.github.io/code-pocket/privacy.html
 
