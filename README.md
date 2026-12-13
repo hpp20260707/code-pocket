@@ -23,7 +23,7 @@ Open Code Pocket Bridge on your Mac and scan its pairing QR code with Code Pocke
 
 在 Mac 上打开 Code Pocket Bridge，再用 iPhone 上的 Code Pocket 扫码配对。
 
-- Latest Mac release: Code Pocket Bridge 1.0.3 (macOS 14+)
+- Latest Mac release: Code Pocket Bridge 1.0.4 (macOS 14+)
 - [Product site / 官网](https://hpp20260707.github.io/code-pocket/)
 - [Mac Bridge releases / 版本发布](https://github.com/hpp20260707/code-pocket/releases)
 - [Support / 支持](https://hpp20260707.github.io/code-pocket/support.html)
